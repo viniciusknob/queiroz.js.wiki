@@ -32,6 +32,16 @@ MockTime também pode ser utilizado para simular lançamentos de horários. Isso
 
 Queiroz irá considerar todo e qualquer MockTime em seus cálculos, como se fossem horários reais. Para isso, lance os horários em ordem de acontecimento, pois a funcionalidade não ordena os mesmos. Para remover, basta clicar no "x".
 
+##### FillTime: Preenchimento Automático de Horários
+Cansado de lançar horários seguindo sempre o mesmo padrão e tendo que fugir do horário britânico? FillTime é um recurso que ataca esse problema (com algumas limitações em sua primeira versão). Para utilizar, basta acessar o menu "hamburger" do dia em questão e clicar em Prencher Horários. Essa ação prenche o total de 4 horários criados dinamicamente, e considerando (neste momento) o limite total calculado de 8h. Os horários base são 08h30, 12h, 13h e 17h30, e a randomização faz os horários serem gerados "ao redor" desses horários base, sendo que:
+
+- Para 08h30 a variação pode chegar em -5 até +5, ou seja, 08h25 e 08h35;
+- Para 12h pode chegar a 11h55;
+- Para 13h pode chegar a 13h05;
+- E o último horário pode variar dependendo do preenchimento dos anteriores.
+
+OBS: Não se preocupe, os campos são apenas preenchidos, e nenhuma ação de "Salvar" é executada. Você ainda vai poder revisar e depois salvar.
+
 ### Termos e Nomeclaturas
 
 ##### Turno
